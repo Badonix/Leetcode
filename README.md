@@ -42,6 +42,7 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 | [0047-permutations-ii](https://github.com/Badonix/Leetcode/tree/main/0047-permutations-ii/) | Medium |
 | [0542-01-matrix](https://github.com/Badonix/Leetcode/tree/main/0542-01-matrix/) | Medium |
 | [0934-shortest-bridge](https://github.com/Badonix/Leetcode/tree/main/0934-shortest-bridge/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Badonix/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Badonix/Leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Badonix/Leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Badonix/Leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -81,12 +82,14 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 | [0141-linked-list-cycle](https://github.com/Badonix/Leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0392-is-subsequence](https://github.com/Badonix/Leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [0567-permutation-in-string](https://github.com/Badonix/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Badonix/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0093-restore-ip-addresses](https://github.com/Badonix/Leetcode/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0392-is-subsequence](https://github.com/Badonix/Leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [0567-permutation-in-string](https://github.com/Badonix/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Badonix/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
