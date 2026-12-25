@@ -8,6 +8,7 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Badonix/Leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/Badonix/Leetcode/tree/main/1009-complement-of-base-10-integer/) | Easy |
 ## Database
 | Problem Name | Difficulty |
@@ -49,6 +50,7 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Badonix/Leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Badonix/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [0934-shortest-bridge](https://github.com/Badonix/Leetcode/tree/main/0934-shortest-bridge/) | Medium |
 ## Breadth-First Search
@@ -56,6 +58,7 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Badonix/Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0542-01-matrix](https://github.com/Badonix/Leetcode/tree/main/0542-01-matrix/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Badonix/Leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Badonix/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [0934-shortest-bridge](https://github.com/Badonix/Leetcode/tree/main/0934-shortest-bridge/) | Medium |
 ## Matrix
@@ -160,4 +163,8 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Badonix/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Badonix/Leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
