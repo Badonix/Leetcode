@@ -98,6 +98,7 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Badonix/Leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/Badonix/Leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Badonix/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Badonix/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,4 +168,9 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Badonix/Leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Badonix/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/Badonix/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
