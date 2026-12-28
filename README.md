@@ -47,6 +47,7 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Badonix/Leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Badonix/Leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Badonix/Leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Badonix/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +153,7 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Badonix/Leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Badonix/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Li Chao Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
