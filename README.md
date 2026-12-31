@@ -73,6 +73,7 @@ BTW here is my [profile](https://leetcode.com/u/badonix)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0841-keys-and-rooms](https://github.com/Badonix/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/Badonix/Leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
